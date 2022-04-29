@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="34a43b8a-608b-44d6-99b5-c2a7891c0023" name="Changes" comment="one python">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/one python.py" beforeDir="false" afterPath="$PROJECT_DIR$/one python.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -199,7 +198,7 @@
       <workItem from="1651143065480" duration="1271000" />
       <workItem from="1651222223970" duration="867000" />
       <workItem from="1651223108192" duration="5846000" />
-      <workItem from="1651229537205" duration="3890000" />
+      <workItem from="1651229537205" duration="4036000" />
     </task>
     <task id="LOCAL-00001" summary="Changes">
       <created>1651141653824</created>
@@ -257,7 +256,14 @@
       <option name="project" value="LOCAL" />
       <updated>1651230067527</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="one python">
+      <created>1651233900766</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1651233900766</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

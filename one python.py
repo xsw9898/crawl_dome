@@ -21,7 +21,7 @@ def get_content(url, data=None):
     while True:
         try:
             rep = requests.get(url, headers=header, timeout=timeout)
-            rep.elapsed = 'utf-8'
+            rep.encoding = 'utf-8'
             # req = urllib,request.Request(url, data, header)
             # response = urllib.request.urlopen(req, timeout=timeout)
             # html1 = response.read().decode('UTF-8', errors='ignore')
