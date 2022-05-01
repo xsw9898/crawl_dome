@@ -1,0 +1,5 @@
+#LWP-Cookies-2.0
+Set-Cookie3: BAIDUID="FAC062ADBF0313392CD397E0E79D64E4:FG=1"; path="/"; domain=".baidu.com"; path_spec; domain_dot; expires="2023-05-01 14:17:28Z"; comment=bd; version=0
+Set-Cookie3: BIDUPSID=FAC062ADBF031339E53860EB9ABE6420; path="/"; domain=".baidu.com"; path_spec; domain_dot; expires="2090-05-19 17:31:35Z"; version=0
+Set-Cookie3: PSTM=1651414646; path="/"; domain=".baidu.com"; path_spec; domain_dot; expires="2090-05-19 17:31:35Z"; version=0
+Set-Cookie3: BD_NOT_HTTPS=1; path="/"; domain="www.baidu.com"; path_spec; expires="2022-05-01 14:22:28Z"; version=0
