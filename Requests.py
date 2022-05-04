@@ -1,6 +1,9 @@
+import logging
 import re
-
+from requests.auth import HTTPBasicAuth
+from requests_oauthlib import OAuth1
 import requests
+from requests import Request, Session
 
 # r = requests.get('https://www.baidu.com/')
 
@@ -84,7 +87,38 @@ import requests
 # r = requests.get('https://www.httpbin.org/cookies')
 # print(r.text)
 
-s = requests.Session()
-s.get('https://www.httpbin.org/cookies/set/number/123456789')
-r = s.get('https://www.httpbin.org/cookies')
+# s = requests.Session()
+# s.get('https://www.httpbin.org/cookies/set/number/123456789')
+# r = s.get('https://www.httpbin.org/cookies')
+# print(r.text)
+import urllib3
+
+# urllib3.disable_warnings()
+# logging.captureWarnings(True)
+# response = requests.get('https://ssr2.scrape.center/', verify=False)
+# response = requests.get('https://ssr2.scrape.center/', cert=('/path/server.crt', '/path/server.key'))
+# print(response.status_code)
+
+# 超时设置
+# r = requests.get('https://httpbin.org/get', timeout=(5, 30))
+# print(r.status_code)
+
+
+# r = requests.get('https://ssr3.scrape.center/', auth=HTTPBasicAuth('admin', 'admin'))
+# print(r.status_code)
+
+
+# url = 'https://api.twitter.com/1.1/account/verify_credentials.json'
+# auth = OAuth1('YOU_APP_KEY', 'YOU_APP_SECRET', 'USER_OAUTH_TOKEN', 'USER_OAUTH_TOKEN_SECRET')
+# requests.get(url, auth=auth)
+
+url = 'https://www.httpbin.org/post'
+data = {'name': 'germey'}
+headers = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.127 Safari/537.36'
+}
+s = Session()
+req = Request('POST', url, data=data, headers=headers)
+prepped = s.prepare_request(req)
+r = s.send(prepped)
 print(r.text)
