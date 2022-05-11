@@ -4,109 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="34a43b8a-608b-44d6-99b5-c2a7891c0023" name="Changes" comment="httpx  1.1   h/2">
-      <change afterPath="$PROJECT_DIR$/Example/Exampleone.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/7号房的礼物 - 7번방의 선물.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/V字仇杀队 - V for Vendetta.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/一一 - Yi yi" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/七武士 - 七人の侍.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/三傻大闹宝莱坞 - 3 Idiots.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/上帝之城 - Cidade de Deus.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/乱世佳人 - Gone with the Wind.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/借东西的小人阿莉埃蒂 - 借りぐらしのアリエッティ.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/倩女幽魂 - A Chinese Ghost Story.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/初恋这件小事 - สิ่งเล็กเล็กที่เรียกว่า...รัก.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/剪刀手爱德华 - Edward Scissorhands.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/加勒比海盗 - Pirates of the Caribbean" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/勇敢的心 - Braveheart.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/十二怒汉 - 12 Angry Men.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/千与千寻 - 千と千尋の神隠し.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/哈利·波特与死亡圣器（下） - Harry Potter and the Deathly Hallows" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/哈利·波特与魔法石 - Harry Potter and the Sorcerer&amp;#x27;s Stone.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/哈尔的移动城堡 - ハウルの動く城.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/唐伯虎点秋香 - Flirting Scholar.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/喜剧之王 - The King of Comedy.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/大话西游之大圣娶亲 - A Chinese Odyssey Part Two - Cinderella.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/大话西游之月光宝盒 - A Chinese Odyssey.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/大闹天宫 - The Monkey King.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/天堂电影院 - Nuovo Cinema Paradiso.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/天空之城 - 天空の城ラピュタ.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/完美的世界 - A Perfect World.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/射雕英雄传之东成西就 - The Eagle Shooting Heroes.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/小鞋子 - بچههای آسمان.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/少年派的奇幻漂流 - Life of Pi.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/幽灵公主 - もののけ姫.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/当幸福来敲门 - The Pursuit of Happyness.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/忠犬八公物语 - ハチ公物語.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/忠犬八公的故事 - Hachi" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/怦然心动 - Flipped.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/恐怖直播 - 더 테러 라이브.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/我爱你 - 그대를 사랑합니다.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/拯救大兵瑞恩 - Saving Private Ryan.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/指环王1：护戒使者 - The Lord of the Rings" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/指环王2：双塔奇兵 - The Lord of the Rings" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/指环王3：王者无敌 - The Lord of the Rings" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/搏击俱乐部 - Fight Club.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/放牛班的春天 - Les choristes.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/教父 - The Godfather.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/教父2 - The Godfather" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/断背山 - Brokeback Mountain.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/新龙门客栈 - New Dragon Gate Inn.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/无敌破坏王 - Wreck-It Ralph.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/无间道 - Infernal Affairs.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/时空恋旅人 - About Time.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/春光乍泄 - Happy Together.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/末代皇帝 - The Last Emperor.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/本杰明·巴顿奇事 - The Curious Case of Benjamin Button.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/机器人总动员 - WALL·E.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/楚门的世界 - The Truman Show.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/泰坦尼克号 - Titanic.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/活着 - To Live.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/海上钢琴师 - La leggenda del pianista sull&amp;#x27;oceano.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/海洋 - Océans.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/海豚湾 - The Cove.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/熔炉 - 도가니.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/爱·回家 - 집으로....json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/狮子王 - The Lion King.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/甜蜜蜜 - Comrades" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/疯狂原始人 - The Croods.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/盗梦空间 - Inception.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/神偷奶爸 - Despicable Me.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/穿条纹睡衣的男孩 - The Boy in the Striped Pajamas.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/窃听风暴 - Das Leben der Anderen.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/素媛 - 소원.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/罗马假日 - Roman Holiday.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/美丽人生 - La vita è bella.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/美丽心灵 - A Beautiful Mind.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/美国往事 - Once Upon a Time in America.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/肖申克的救赎 - The Shawshank Redemption.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/致命魔术 - The Prestige.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/英雄本色 - A Better Tomorrow.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/萤火之森 - 蛍火の杜へ.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/蝙蝠侠：黑暗骑士 - The Dark Knight.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/蝙蝠侠：黑暗骑士崛起 - The Dark Knight Rises.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/触不可及 - Intouchables.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/辛德勒的名单 - Schindler&amp;#x27;s List.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/辩护人 - 변호인.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/迁徙的鸟 - The Travelling Birds.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/这个杀手不太冷 - Léon.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/速度与激情5 - Fast Five.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/钢琴家 - The Pianist.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/闻香识女人 - Scent of a Woman.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/阿凡达 - Avatar.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/阿飞正传 - Days of Being Wild.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/霸王别姬 - Farewell My Concubine.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/音乐之声 - The Sound of Music.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/风之谷 - 風の谷のナウシカ.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/飞屋环游记 - Up.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/驯龙高手 - How to Train Your Dragon.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/鬼子来了 - Devils on the Doorstep.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/魂断蓝桥 - Waterloo Bridge.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/黄金三镖客 - Il buono, il brutto, il cattivo..json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/黑客帝国 - The Matrix.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/黑客帝国3：矩阵革命 - The Matrix Revolutions.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Example/results/龙猫 - となりのトトロ.json" afterDir="false" />
+    <list default="true" id="34a43b8a-608b-44d6-99b5-c2a7891c0023" name="Changes" comment="exampleone">
+      <change afterPath="$PROJECT_DIR$/Xpath demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/text.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -117,12 +17,12 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="HTTP Request" />
         <option value="HTTP Public Environment File" />
         <option value="JavaScript File" />
         <option value="Python Unit Test" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -157,27 +57,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_ADD_EXTERNAL_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
-      "HTTP Request"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;HTTP Request&quot;
     ]
   }
-}]]></component>
-  <component name="RunManager" selected="Python.Exampleone">
+}</component>
+  <component name="RunManager" selected="Python.Xpath demo">
     <configuration name="Exampleone" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="lielie" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -200,7 +100,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Requests" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Xpath demo" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="lielie" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
@@ -213,7 +113,7 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Requests.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Xpath demo.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -312,11 +212,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.Xpath demo" />
         <item itemvalue="Python.Exampleone" />
         <item itemvalue="Python.httpx dome (1)" />
         <item itemvalue="Python.httpx dome" />
         <item itemvalue="Python.regular expression" />
-        <item itemvalue="Python.Requests" />
       </list>
     </recent_temporary>
   </component>
@@ -348,7 +248,10 @@
       <workItem from="1651733445419" duration="530000" />
       <workItem from="1651734026189" duration="1728000" />
       <workItem from="1651735780235" duration="1649000" />
-      <workItem from="1651737457136" duration="13295000" />
+      <workItem from="1651737457136" duration="13586000" />
+      <workItem from="1651915187506" duration="5952000" />
+      <workItem from="1652273556294" duration="1885000" />
+      <workItem from="1652276433178" duration="5000" />
     </task>
     <task id="LOCAL-00001" summary="Changes">
       <created>1651141653824</created>
@@ -476,7 +379,14 @@
       <option name="project" value="LOCAL" />
       <updated>1651739653276</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="exampleone">
+      <created>1651751312345</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1651751312345</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TerminalProjectNonSharedOptionsProvider">
@@ -534,7 +444,8 @@
     <MESSAGE value="requests" />
     <MESSAGE value="regular expression" />
     <MESSAGE value="httpx  1.1   h/2" />
-    <option name="LAST_COMMIT_MESSAGE" value="httpx  1.1   h/2" />
+    <MESSAGE value="exampleone" />
+    <option name="LAST_COMMIT_MESSAGE" value="exampleone" />
     <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
@@ -548,6 +459,7 @@
     <SUITE FILE_PATH="coverage/lielie$httpx.coverage" NAME="httpx 覆盖结果" MODIFIED="1651733585381" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/lielie$main.coverage" NAME="main 覆盖结果" MODIFIED="1651139077063" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/lielie$test.coverage" NAME="test 覆盖结果" MODIFIED="1651146672099" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/lielie$Xpath_demo.coverage" NAME="Xpath demo 覆盖结果" MODIFIED="1651920939286" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/lielie$Exampleone.coverage" NAME="Exampleone 覆盖结果" MODIFIED="1651751194652" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Example" />
   </component>
 </project>
