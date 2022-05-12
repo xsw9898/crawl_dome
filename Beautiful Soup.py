@@ -1,0 +1,119 @@
+# html = """
+# <html><head><title>The Dormouse's story</title></head>
+# <body>
+# <p class="story">Once upon a time there were three little sisters; and their names were
+# <a href="http://example.com/elsie" class="sister" id="link1"><span>Elsie</span></a> Hello
+# <a href="http://example.com/lacie" class="sister" id="link2">Lacie</a> and
+# <a href="http://example.com/tillie" class="sister" id="link3">Tillie </a>;
+# and they lived at the bottom of a well.</p>
+# <p class="story">...</p>
+# </body>
+# </html>
+# """
+
+# html = """
+# <html>
+# <body>
+#  <p class="story">
+#    Once upon a time there were three little sisters; and their names were
+#    <a href="http://example.com/elsie" class="sister" id="link1">Bob</a><a href=
+#    "http://example.com/lacie" class="sister" id="link2">Lacie</a>
+#  </p>
+# </body>
+# </html>
+# """
+
+html = """
+<div class="panel">
+    <div class="panel-heading">
+        <h4>Hello</h4>
+    </div>
+    <div class="panel-body">
+        <ul class="list" id="list-1" name="elements">
+            <li class="element">Foo</li>
+            <li class="element">Bar</li>
+            <li class="element">Jay</li>
+        </ul>
+        <ul class="list list-small" id="list-2">
+            <li class="element">Foo</li>
+            <li class="element">Bar</li>
+        </ul>
+    </div>
+</div>
+"""
+import re
+
+html1 = """
+<div class="panel">
+    <div class="panel-body">
+        <a>Hello, this is a link</a>
+        <a>Hello, this is a link, too</a>
+    </div>
+</div>
+"""
+# <p class="title" name="dromouse"><b>The Dormouse's story</b></p>
+from bs4 import BeautifulSoup
+
+soup = BeautifulSoup(html, 'lxml')
+# print(soup.prettify())
+# print(soup.title.string)
+# print(soup.title)
+# print(type(soup.title))
+# print(soup.title.string)
+# print(soup.head)
+# print(soup.p)
+# print(soup.title.name)
+# print(soup.p.attrs)
+# print((soup.p.attrs['name']))
+# print(soup.p['class'])
+# print(soup.p['name'])
+# print(soup.head.title)
+# print(type(soup.head.title))
+# print(soup.head.title.string)
+
+# print(soup.p.contents)
+
+# print(soup.p.children)  #获取子节点
+# for i, child in enumerate(soup.p.children):
+#    print(i, child)
+
+# print(soup.p.descendants) #获取子孙节点
+# for i, child in enumerate(soup.p.descendants):
+#    print(i, child)
+
+# print(soup.a.parent) #获取父节点
+# print(type(soup.a.parents))
+# print(list(enumerate(soup.a.parents))) #获取祖先节点
+
+# print('Next Sibling', soup.a.next_sibling)  #获取兄弟节点，上一个和下一个
+# print('Prev Sibling', soup.a.previous_sibling)
+# print('Next Siblings', list(enumerate(soup.a.next_siblings)))
+# print('Prev Siblings', list(enumerate(soup.a.previous_siblings)))
+
+# print('Next Sibling:')
+# print(type(soup.a.next_sibling))
+# print(soup.a.next_sibling)
+# print(soup.a.next_sibling.string)
+# print('Parent:')
+# print(type(soup.a.parents))
+# print(list(soup.a.parents)[0])
+# print(list(soup.a.parents)[0].attrs['class'])
+
+# find_all
+# print(soup.find_all(name='ul'))
+# print(type(soup.find_all(name='ul')[0]))
+# for ul in soup.find_all(name='ul'):
+#    print(ul.find_all(name='li'))
+#    for li in ul.find_all(name='li'):
+#        print(li.string)
+
+# print(soup.find_all(attrs={'id': 'list-1'}))
+# print(soup.find_all(attrs={'name': 'elements'}))
+# print(soup.find_all(id='list-1'))
+# print(soup.find_all(class_='element'))
+
+# print(soup.find_all(text=re.compile('too')))
+
+print(soup.find(name='ul'))
+print(type(soup.find(name='ul')))
+print(soup.find(class_='list'))
