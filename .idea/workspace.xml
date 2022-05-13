@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="34a43b8a-608b-44d6-99b5-c2a7891c0023" name="Changes" comment="Xpath">
-      <change afterPath="$PROJECT_DIR$/Beautiful Soup.py" afterDir="false" />
+    <list default="true" id="34a43b8a-608b-44d6-99b5-c2a7891c0023" name="Changes" comment="Beautifuk">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Beautiful Soup.py" beforeDir="false" afterPath="$PROJECT_DIR$/Beautiful Soup.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,8 +20,8 @@
         <option value="HTTP Public Environment File" />
         <option value="JavaScript File" />
         <option value="Python Unit Test" />
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -63,6 +63,7 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/Program Files (x86)/最新永久激活/最新一键激活（建议使用）/ja-netfilter-all/ja-netfilter.jar&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -212,10 +213,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.Beautiful Soup" />
+        <item itemvalue="Python.httpx dome" />
+        <item itemvalue="Python.httpx dome (1)" />
         <item itemvalue="Python.Xpath demo" />
         <item itemvalue="Python.Exampleone" />
-        <item itemvalue="Python.httpx dome (1)" />
-        <item itemvalue="Python.httpx dome" />
       </list>
     </recent_temporary>
   </component>
@@ -253,7 +254,19 @@
       <workItem from="1652276433178" duration="5000" />
       <workItem from="1652276525419" duration="1211000" />
       <workItem from="1652288721692" duration="6009000" />
-      <workItem from="1652353381276" duration="15290000" />
+      <workItem from="1652353381276" duration="15334000" />
+      <workItem from="1652450194820" duration="1988000" />
+      <workItem from="1652452211497" duration="97000" />
+      <workItem from="1652452316490" duration="152000" />
+      <workItem from="1652452801739" duration="42000" />
+      <workItem from="1652452851647" duration="21000" />
+      <workItem from="1652452880197" duration="350000" />
+      <workItem from="1652453241248" duration="244000" />
+      <workItem from="1652453499873" duration="1080000" />
+      <workItem from="1652454731854" duration="24000" />
+      <workItem from="1652454801709" duration="145000" />
+      <workItem from="1652454956449" duration="16000" />
+      <workItem from="1652455005078" duration="1098000" />
     </task>
     <task id="LOCAL-00001" summary="Changes">
       <created>1651141653824</created>
@@ -402,7 +415,14 @@
       <option name="project" value="LOCAL" />
       <updated>1652300321375</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="Beautifuk">
+      <created>1652391214426</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1652391214426</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TerminalProjectNonSharedOptionsProvider">
@@ -462,7 +482,8 @@
     <MESSAGE value="httpx  1.1   h/2" />
     <MESSAGE value="exampleone" />
     <MESSAGE value="Xpath" />
-    <option name="LAST_COMMIT_MESSAGE" value="Xpath" />
+    <MESSAGE value="Beautifuk" />
+    <option name="LAST_COMMIT_MESSAGE" value="Beautifuk" />
     <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
@@ -478,6 +499,6 @@
     <SUITE FILE_PATH="coverage/lielie$Requests.coverage" NAME="Requests 覆盖结果" MODIFIED="1651655746516" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/lielie$httpx.coverage" NAME="httpx 覆盖结果" MODIFIED="1651733585381" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/lielie$Xpath_demo.coverage" NAME="Xpath demo 覆盖结果" MODIFIED="1652299109714" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/lielie$Beautiful_Soup.coverage" NAME="Beautiful Soup 覆盖结果" MODIFIED="1652390882029" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/lielie$Beautiful_Soup.coverage" NAME="Beautiful Soup 覆盖结果" MODIFIED="1652455980487" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

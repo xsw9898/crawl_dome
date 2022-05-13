@@ -114,6 +114,20 @@ soup = BeautifulSoup(html, 'lxml')
 
 # print(soup.find_all(text=re.compile('too')))
 
-print(soup.find(name='ul'))
-print(type(soup.find(name='ul')))
-print(soup.find(class_='list'))
+# print(soup.find(name='ul'))
+# print(type(soup.find(name='ul')))
+# print(soup.find(class_='list'))
+
+# print(soup.select('.panel .panel-heading'))
+# print(soup.select('ul li'))
+# print(soup.select('#list-2 .element'))
+# print(type(soup.select('ul')[0]))
+
+# for ul in soup.select('ul'):
+#    print(ul.select('li'))
+#    print(ul['id'])
+#    print((ul.attrs['id']))
+
+for li in soup.select('li'):
+    print('Get Text:', li.get_text())
+    print('String:', li.string)
