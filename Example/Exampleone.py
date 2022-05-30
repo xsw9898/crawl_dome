@@ -35,7 +35,7 @@ def scrape_index(page):
     return scrape_page(index_url)
 
 
-def parse_index(html):
+def parse_index(html):  # 获取详情页的url拼接
     pattern = re.compile('<a.*?href="(.*?)".*?class="name">')
     items = re.findall(pattern, html)
     if not items:

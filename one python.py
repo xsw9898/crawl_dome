@@ -85,7 +85,7 @@ def get_data(html_text):
 
 def write_data(data, name):
     file_name = name
-    with open(file_name, 'a+', errors='ignore', newline='') as f:
+    with open(file_name, 'a', errors='ignore', newline='') as f:
         f_cvs = csv.writer(f)
         f_cvs.writerows(data)
 
