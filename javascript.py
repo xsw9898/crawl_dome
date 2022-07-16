@@ -146,7 +146,7 @@ from selenium.webdriver import ChromeOptions
 
 # 无头模式
 option = ChromeOptions()
-option.add_argument('--headless')
+# option.add_argument('--headless')
 browser = webdriver.Chrome(options=option)
 browser.set_window_size(1366, 768)
 browser.get('https://www.baidu.com')

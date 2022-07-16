@@ -1,3 +1,4 @@
+import datetime
 import json
 import logging
 import multiprocessing
@@ -13,7 +14,8 @@ logging.basicConfig(level=logging.INFO,
 
 BASE_URL = 'https://ssr1.scrape.center'
 TOTAL_PAGE = 10
-RESULTS_DIR = 'results'
+Date_Time = datetime.datetime.now().strftime('%Y%m%d')
+RESULTS_DIR = 'regulation/' + Date_Time + '/ec/jiuxian.com'
 exists(RESULTS_DIR) or makedirs(RESULTS_DIR)
 
 
